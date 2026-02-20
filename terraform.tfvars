@@ -1,0 +1,14 @@
+rds_region                     = "ap-south-1"
+rds_instance_class             = "db.t3.micro"
+rds_db_name                    = "terraformdatabase"
+rds_db_engine                  = "postgres"
+rds_db_engine_version          = "18.1"
+rds_db_engine_pggroup          = "18"
+rds_db_username                = "vaibhav"
+rds_db_password                = "vaibhav9988"
+rds_allocated_storage          = 20
+vpc_id_for_rds_instance        = "vpc-08a712b1f4c3b9d0e"
+db_subnet_ids                  = ["subnet-0a88cfb8b1893289f", "subnet-0fa292f59dc93c62a"]
+rds_db_backup_retention_period = 0
+rds_db_backup_window           = "03:00-04:00"
+rds_maintenance_window         = "sun:05:00-sun:06:00"
